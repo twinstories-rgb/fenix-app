@@ -1,5 +1,7 @@
 # FENIX
 
+![FENIX playing a song in the Now Playing view](images/01-fenix-hero.jpg)
+
 A Liquid Glass music and video player for Windows, with live radio and TV.
 
 **[Download the latest version](https://github.com/twinstories-rgb/fenix-app/releases/latest)** (Windows 64-bit)
@@ -12,6 +14,16 @@ A Liquid Glass music and video player for Windows, with live radio and TV.
 - Live radio by genre and country, and live TV by category and country
 - Your own M3U, M3U8 and PLS playlists
 - AVI, WMA, AIFF, MKV and other formats through the included FFmpeg
+
+## Screenshots
+
+| | |
+| --- | --- |
+| [![Music library](images/02-library.jpg)](images/02-library.jpg)<br>Music library | [![Synced lyrics](images/03-lyrics.jpg)](images/03-lyrics.jpg)<br>Synced lyrics |
+| [![Visualizer](images/04-visualizer.jpg)](images/04-visualizer.jpg)<br>Visualizer | [![Radio by category](images/05-radio.jpg)](images/05-radio.jpg)<br>Radio by category |
+| [![Cinema Mode](images/06-cinema.jpg)](images/06-cinema.jpg)<br>Cinema Mode | [![Mini Player styles](images/07-mini-player.jpg)](images/07-mini-player.jpg)<br>Mini Player styles |
+
+The songs, artwork, film and stations shown are demo content.
 
 ## Install
 
@@ -26,7 +38,7 @@ Stations come from [Radio Browser](https://www.radio-browser.info) and the publi
 
 ## About this repository
 
-This repository holds the app downloads only. The "Source code" links that GitHub adds to every release contain just this README.
+This repository holds the app downloads only. The "Source code" links that GitHub adds to every release contain just this README and its images.
 
 ## Third-party software
 
